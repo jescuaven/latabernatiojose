@@ -1,0 +1,2 @@
+# Requiere dar de alta www como dominio personalizado, DNS y certificado.
+https://www.latabernatiojose.es/* https://latabernatiojose.es/:splat 301

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" fill="#203128" r="49"/>
+  <circle cx="50" cy="50" fill="none" r="42" stroke="#d6ac70"/>
+  <text fill="#f4edde" font-family="Georgia" font-size="40" text-anchor="middle" x="50" y="65">TJ</text>
+</svg>

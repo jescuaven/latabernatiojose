@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Imagen provisional pendiente de sustituir por una fotografía real">
+  <rect width="800" height="600" fill="#e9e0cc"/>
+  <rect x="18" y="18" width="764" height="564" fill="none" stroke="#b6a583" stroke-width="2"/>
+  <circle cx="400" cy="260" r="64" fill="#203128"/>
+  <circle cx="400" cy="260" r="55" fill="none" stroke="#d6ac70"/>
+  <text x="400" y="276" fill="#f4edde" font-family="Georgia, serif" font-size="52" text-anchor="middle">TJ</text>
+  <text x="400" y="378" fill="#203128" font-family="Georgia, serif" font-size="30" text-anchor="middle" letter-spacing="6">TABERNA TÍO JOSÉ</text>
+  <text x="400" y="412" fill="#815126" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" letter-spacing="3">IMAGEN PROVISIONAL</text>
+</svg>
