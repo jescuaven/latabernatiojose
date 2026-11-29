@@ -1,0 +1,24 @@
+<meta charset="utf-8" />
+<meta content="width=device-width,initial-scale=1" name="viewport" />
+<meta content="#203128" name="theme-color" />
+<meta content="strict-origin-when-cross-origin" name="referrer" />
+<title>{{ page.title | escape }}</title>
+<meta content="{{ page.description | escape }}" name="description" />
+<meta content="{{ page.robots | default: 'index, follow' }}" name="robots" />
+{%- unless page.url == '/404.html' %}
+<link href="{{ page.url | absolute_url }}" rel="canonical" />
+<meta content="es_ES" property="og:locale" />
+<meta content="website" property="og:type" />
+<meta content="{{ site.title }}" property="og:site_name" />
+<meta content="{{ page.title | escape }}" property="og:title" />
+<meta content="{{ page.description | escape }}" property="og:description" />
+<meta content="{{ page.url | absolute_url }}" property="og:url" />
+<meta content="{{ '/assets/img/fondos/terraza.jpg' | absolute_url }}" property="og:image" />
+<meta content="Terraza de Taberna Tío José en Quintanar de la Orden" property="og:image:alt" />
+<meta content="summary_large_image" name="twitter:card" />
+{%- endunless %}
+<link href="{{ '/assets/img/corporativo/logotipo_recortado_180x180.png' | relative_url }}" rel="icon"
+  type="image/png" />
+<link href="{{ '/assets/img/corporativo/logotipo_recortado_180x180.png' | relative_url }}" rel="apple-touch-icon" />
+<link href="{{ '/assets/css/estilos.css' | relative_url }}" rel="stylesheet" />
+<script defer src="{{ '/assets/js/portal.js' | relative_url }}"></script>

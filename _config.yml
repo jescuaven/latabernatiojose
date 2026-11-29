@@ -1,0 +1,33 @@
+# ------------------------------------------------------------------
+# Taberna Tío José · Configuración de Jekyll para GitHub Pages
+# ------------------------------------------------------------------
+# GitHub Pages compila el sitio con Jekyll: este fichero hace que
+# funcionen los {% include %} de _includes/ y que todas las rutas
+# (estilos, scripts, imágenes y enlaces) apunten al sitio correcto.
+
+title: "Taberna Tío José"
+lang: "es"
+
+# Publicación actual como sitio de proyecto:
+#   https://jescuaven.github.io/latabernatiojose/
+url: "https://jescuaven.github.io"
+baseurl: "/latabernatiojose"
+
+# Si más adelante conectas el dominio propio latabernatiojose.es,
+# cambia SOLO estas dos líneas (y crea el fichero CNAME):
+#   url: "https://latabernatiojose.es"
+#   baseurl: ""
+
+# Sin tema: el diseño es 100 % propio (assets/css/estilos.css).
+# Evita que GitHub Pages añada su tema por defecto (Primer).
+theme: null
+
+# Ficheros del repositorio que no deben publicarse.
+exclude:
+  - README.md
+  - LEEME.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - "*.zip"

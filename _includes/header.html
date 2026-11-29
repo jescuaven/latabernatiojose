@@ -1,0 +1,37 @@
+<a class="skip" href="#contenido">
+  Saltar al contenido
+</a>
+<header class="header">
+  <div class="wrap bar">
+    <a aria-label="Taberna Tío José, inicio" class="brand" href="{{ '/' | relative_url }}">
+      <img alt="" decoding="async" src="{{ '/assets/img/corporativo/logotipo_completo.png' | relative_url }}" />
+    </a>
+    <nav aria-label="Navegación principal" class="nav" id="navegacion">
+      <a href="{{ '/' | relative_url }}#contenido">
+        Inicio
+      </a>
+      <a href="{{ '/' | relative_url }}#taberna">
+        La taberna
+      </a>
+      <a href="{{ '/historia.html' | relative_url }}" {% if page.url=='/historia.html' %} aria-current="page" {% endif
+        %}>
+        Historia
+      </a>
+      <a href="{{ '/' | relative_url }}#especialidades">
+        Especialidades
+      </a>
+      <a href="{{ '/' | relative_url }}#terraza">
+        Terraza
+      </a>
+      <a href="{{ '/' | relative_url }}#visitanos">
+        Visítanos
+      </a>
+    </nav>
+    <a aria-label="Llamar al +34 662 44 86 85" class="call" href="tel:+34662448685">
+      Llamar
+    </a>
+    <button aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú" class="toggle" type="button">
+      Menú ☰
+    </button>
+  </div>
+</header>
