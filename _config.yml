@@ -1,0 +1,6 @@
+exclude:
+  - documentacion
+  - herramientas
+  - README.md
+  - previsualizar.py
+  - _site_local
