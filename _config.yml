@@ -5,7 +5,7 @@
 # funcionen los {% include %} de _includes/ y que todas las rutas
 # (estilos, scripts, imágenes y enlaces) apunten al sitio correcto.
 
-title: "Taberna Tío José"
+title: "La Taberna Tío José"
 lang: "es"
 
 # Publicación actual como sitio de proyecto:
